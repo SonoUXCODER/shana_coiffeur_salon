@@ -1,0 +1,7 @@
+# Entwurf / draft — noch nicht freigegeben.
+# Solange der Salon nicht zugestimmt hat, darf diese Seite nirgends
+# indexiert werden. Sie würde sonst mit dem echten Google-Eintrag
+# von Coiffeur Shana konkurrieren.
+
+User-agent: *
+Disallow: /

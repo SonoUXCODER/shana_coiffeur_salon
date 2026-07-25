@@ -1,0 +1,58 @@
+FOTOS DO SALÃO
+==============
+
+O QUE ESTÁ AQUI
+---------------
+salon-1-raum.jpg      1600x900   Foto grande do salão. É o FUNDO DA HERO.
+salon-5-raum.jpg       960x720   Salão, outro ângulo. Galeria, 1º arco.
+salon-2-schnitt.jpg   1125x1118  Corte pronto sob o letreiro. Galeria, 2º.
+salon-3-schnitt.jpg   1125x1125  Corte e barba sob o letreiro. Galeria, 3º.
+salon-4-terrasse.jpg  1600x843   Café no terraço. Galeria, 4º.
+
+logo-original.png                O logo real. Só referência — o site
+                                 redesenha a tesoura e o pente em SVG.
+
+Todas baixadas do perfil do Google do salão, na maior resolução
+que o Google entrega.
+
+
+PARA TROCAR UMA FOTO
+--------------------
+Substitua o arquivo mantendo o mesmo nome. Nada mais precisa mudar.
+
+Se trocar a foto da hero (salon-1-raum.jpg), use uma HORIZONTAL e
+larga — 1920x1080 ou mais. Ela é cortada em tela cheia, e o texto
+fica sobre o lado esquerdo, então deixe esse lado sem detalhe
+importante.
+
+As da galeria funcionam melhor em formato VERTICAL (retrato),
+porque os arcos são altos. As atuais são quadradas e são cortadas
+em cima e embaixo — se tiver versões verticais, ficam melhores.
+
+
+PARA ADICIONAR MAIS
+-------------------
+A galeria é uma grade: dá para pôr 6, 8, quantas quiser.
+No index.html, procure por <div class="gal" id="gal"> e copie um
+bloco <button class="gal__item"> inteiro, trocando o src, o alt e
+o data-cap. O lightbox pega as novas automaticamente.
+
+
+ONDE PEGAR MAIS FOTOS
+---------------------
+Como dono, você tem os originais em melhor qualidade:
+
+Google Business Profile  business.google.com > Fotos
+Instagram                Configurações > Central de contas >
+                         Suas informações e permissões >
+                         Baixar informações
+
+
+ATENÇÃO
+-------
+O perfil do Google mistura, na mesma página, fotos da seção
+"lugares semelhantes" — ou seja, de OUTRAS barbearias. Vieram 9
+fotos e 4 eram de outros salões (um Barbershop F.B. escuro, um
+salão com espelhos dourados, um salão feminino branco e uma
+recepcionista). Essas foram apagadas. Se for baixar mais fotos
+por conta própria, confira uma por uma antes de usar.
